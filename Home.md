@@ -1,5 +1,5 @@
 # Welcome to the Sim-HackEXE Wiki!
-* Here you may find many useful guides and howto's! 
+* Here you may find many useful guides and howto's! *
 ***
 
 ##Table of contents
